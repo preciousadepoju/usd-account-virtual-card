@@ -1,0 +1,8 @@
+
+{
+  "name": "NeoVault USD Digital Banking",
+  "description": "A high-fidelity, production-grade USD digital banking application designed for the African market, featuring virtual cards, multi-currency wallets, and advanced transaction management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
